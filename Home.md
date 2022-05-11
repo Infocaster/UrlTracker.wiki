@@ -4,16 +4,19 @@ The URL Tracker makes url management easy. Your visitors will no longer be lost 
 
 ## Versions
 Check out the documentation for different versions:
-* 9.x (Umbraco 9)
-   * [Getting started](./Getting-started#version-9)
-   * [Configuration](./Configuration#version-9)
-   * [Extending](./Extending#version-9)
-   * [FAQ](./Frequently-asked-questions#version-9)
-* 5.x (Umbraco 8)
-   * [Getting started](./Getting-started#version-5)
-   * [Configuration](./Configuration#version-5)
-   * [Extending](./Extending#version-5)
-   * [FAQ](./Frequently-asked-questions#version-5)
+### Version 9
+_Compatible with Umbraco 9_
+* [Getting started](./Getting-started#version-9)
+* [Configuration](./Configuration#version-9)
+* [Extending](./Extending#version-9)
+* [FAQ](./Frequently-asked-questions#version-9)
+
+### Version 5
+_Compatible with Umbraco 8_
+* [Getting started](./Getting-started#version-5)
+* [Configuration](./Configuration#version-5)
+* [Extending](./Extending#version-5)
+* [FAQ](./Frequently-asked-questions#version-5)
 
 <a href="https://infocaster.net">
 <img align="right" height="200" src="https://github.com/Infocaster/.github/blob/cba580027a6761844ddab7267f85debe31e96f1a/assets/Infocaster_Corner.png?raw=true">
