@@ -21,8 +21,7 @@ app.UseUmbraco()
 ```
 Now build your project and you should be ready to make your visitors happy!
 
-## Next Step
-The next step explains [how to configure the URL Tracker](./Configuration#version-9).
+_Continue on to learn [how to configure the URL Tracker](./Configuration#version-9)._
 
 ***
 
@@ -37,8 +36,7 @@ The URL Tracker should work on Umbraco Cloud.
 The URL Tracker is available via NuGet. Visit [the URL Tracker on NuGet](https://www.nuget.org/packages/UrlTracker/) for instructions on how to install the URL Tracker package in your website.
 Once installed, build your project and you're ready to make your visitors happy!
 
-## Next Step
-The next step explains [how to configure the URL Tracker](./Configuration#version-5).
+_Continue on to learn [how to configure the URL Tracker](./Configuration#version-5)._
 <a href="https://infocaster.net">
 <img align="right" height="200" src="https://github.com/Infocaster/.github/blob/cba580027a6761844ddab7267f85debe31e96f1a/assets/Infocaster_Corner.png?raw=true">
 </a>
