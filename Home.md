@@ -5,15 +5,15 @@ The URL Tracker makes url management easy. Your visitors will no longer be lost 
 ## Versions
 Check out the documentation for different versions:
 * 9.x (Umbraco 9)
-   * [Getting started](./Getting-started.md#version-9)
-   * [Configuration](./Configuration.md#version-9)
-   * [Extending](./Extending.md#version-9)
-   * [FAQ](./Frequently-asked-questions.md#version-9)
+   * [Getting started](./Getting-started#version-9)
+   * [Configuration](./Configuration#version-9)
+   * [Extending](./Extending#version-9)
+   * [FAQ](./Frequently-asked-questions#version-9)
 * 5.x (Umbraco 8)
-   * [Getting started](./Getting-started.md#version-5)
-   * [Configuration](./Configuration.md#version-5)
-   * [Extending](./Extending.md#version-5)
-   * [FAQ](./Frequently-asked-questions.md#version-5)
+   * [Getting started](./Getting-started#version-5)
+   * [Configuration](./Configuration#version-5)
+   * [Extending](./Extending#version-5)
+   * [FAQ](./Frequently-asked-questions#version-5)
 
 ***
 _This documentation is a work in progress. It'll likely change a lot. Keep an eye out for updates!_
