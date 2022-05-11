@@ -39,3 +39,6 @@ Once installed, build your project and you're ready to make your visitors happy!
 
 ## Next Step
 The next step explains [how to configure the URL Tracker](./Configuration#version-5).
+<a href="https://infocaster.net">
+<img align="right" height="200" src="https://github.com/Infocaster/.github/blob/cba580027a6761844ddab7267f85debe31e96f1a/assets/Infocaster_Corner.png?raw=true">
+</a>
