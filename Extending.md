@@ -283,7 +283,7 @@ public class ApiRequestFilter : IRequestInterceptFilter
     {
         // Return false to stop processing of this url. Return true to continue processing.
         //    If any filter returns false, the URL Tracker will not process the request.
-        return new ValueTask<bool>(url.Path?.StartsWith("/api") is not true);
+        return new ValueTask<bool>(url.Path?.StartsWith("/api") != true);
     }
 }
 
@@ -315,7 +315,7 @@ public class JsSourceMapClientErrorFilter : IClientErrorFilter
     {
         // Return false to stop prevent registration of this client error. Return true to continue registration
         //    If any filter returns false, the URL Tracker will not register the client error.
-        return new ValueTask<bool>(notification.Url.Path?.EndsWith(".js.map") is not true);
+        return new ValueTask<bool>(notification.Url.Path?.EndsWith(".js.map") != true);
     }
 }
 
