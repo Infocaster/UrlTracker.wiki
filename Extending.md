@@ -176,6 +176,8 @@ public class MyComposer : IComposer
 The next step is to handle the intercept
 
 ```csharp
+using UrlTracker.Web.Processing;
+
 public class MyInterceptHandler : ResponseInterceptHandlerBase<MyInterceptModel>
 {
     protected override async ValueTask HandleAsync(RequestDelegate next, HttpContext context, MyInterceptModel intercept)
