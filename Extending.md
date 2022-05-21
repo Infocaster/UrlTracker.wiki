@@ -123,7 +123,7 @@ public class MyComposer : IComposer
 Should you find that the URL Tracker matching services are not enough for your needs, the URL Tracker provides means to extend matching and handling logic. The process takes two steps, though more customization is possible if required
 
 ### Matching
-The first step is to create a custom matching component. In the URL Tracker, these are called 'handlers'.
+The first step is to create a custom matching component. In the URL Tracker, these are called 'interceptors'.
 ```csharp
 using UrlTracker.Core;
 using UrlTracker.Core.Domain.Models;
@@ -173,7 +173,7 @@ public class MyComposer : IComposer
 ```
 
 ### Handling
-The next step is to handle the intercept
+The next step is to handle the intercept with so called 'Intercept handlers'
 
 ```csharp
 using UrlTracker.Web.Processing;
@@ -340,7 +340,7 @@ public class MyComposer : IUserComposer
 Should you find that the URL Tracker matching services are not enough for your needs, the URL Tracker provides means to extend matching and handling logic. The process takes two steps, though more customization is possible if required
 
 ### Matching
-The first step is to create a custom matching component. In the URL Tracker, these are called 'handlers'.
+The first step is to create a custom matching component. In the URL Tracker, these are called 'interceptors'.
 ```csharp
 using UrlTracker.Core;
 using UrlTracker.Core.Domain.Models;
@@ -390,7 +390,7 @@ public class MyComposer : IUserComposer
 ```
 
 ### Handling
-The next step is to handle the intercept
+The next step is to handle the intercept with so called 'Intercept handlers'
 
 ```csharp
 using UrlTracker.Web.Processing;
