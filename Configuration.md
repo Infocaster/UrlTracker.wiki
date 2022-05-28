@@ -62,7 +62,7 @@ The URL Tracker exposes some configurations in the appsettings.json file. All co
 ## MaxCachedIntercepts
 | Type | Default | Description |
 |:-----|:--------|:------------|
-| long | `5000`  | Set this value to the amount of intercepts that should be cached by the UrlTracker. This not only includes redirects, but also 200 OK responses, 410 GONE responses and 404 NOT FOUND responses.
+| long | `5000`  | Set this value to the amount of intercepts that should be cached by the URL Tracker. This not only includes redirects, but also 200 OK responses, 410 GONE responses and 404 NOT FOUND responses.
 
 ## EnableInterceptCaching
 | Type | Default | Description |
@@ -134,7 +134,7 @@ After installation, the URL Tracker will have added several configurations in yo
 ## urlTracker:maxCachedIntercepts
 | Type | Default | Description |
 |:-----|:--------|:------------|
-| long | `5000`  | Set this value to the amount of intercepts that should be cached by the UrlTracker. This not only includes redirects, but also 200 OK responses, 410 GONE responses and 404 NOT FOUND responses.
+| long | `5000`  | Set this value to the amount of intercepts that should be cached by the URL Tracker. This not only includes redirects, but also 200 OK responses, 410 GONE responses and 404 NOT FOUND responses.
 
 ## urlTracker:enableInterceptCaching
 | Type | Default | Description |
