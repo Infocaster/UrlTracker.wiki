@@ -1,4 +1,4 @@
-# Version 9
+# Version 9 & 10
 
 ## Create, search and update redirects in code
 Use the public api to create, search and update redirects in code:

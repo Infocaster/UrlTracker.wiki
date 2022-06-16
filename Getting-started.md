@@ -1,4 +1,4 @@
-# Version 9
+# Version 9 & 10
 _This content is also available in [the readme](https://github.com/Infocaster/UrlTracker/blob/v9/main/README.md)_
 
 ## Requirements
@@ -21,7 +21,7 @@ app.UseUmbraco()
 ```
 Now build your project and you should be ready to make your visitors happy!
 
-_Continue on to learn [how to configure the URL Tracker](./Configuration#version-9)._
+_Continue on to learn [how to configure the URL Tracker](./Configuration#version-9--10)._
 
 ***
 

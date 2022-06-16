@@ -4,12 +4,12 @@ The URL Tracker makes url management easy. Your visitors will no longer be lost 
 
 ## Versions
 Check out the documentation for different versions:
-### Version 9
-_Compatible with Umbraco 9_
-* [Getting started](./Getting-started#version-9)
-* [Configuration](./Configuration#version-9)
-* [Extending](./Extending#version-9)
-* [FAQ](./Frequently-asked-questions#version-9)
+### Version 9 & 10
+_Compatible with Umbraco 9 & 10 respectively_
+* [Getting started](./Getting-started#version-9--10)
+* [Configuration](./Configuration#version-9--10)
+* [Extending](./Extending#version-9--10)
+* [FAQ](./Frequently-asked-questions#version-9--10)
 
 ### Version 5
 _Compatible with Umbraco 8_

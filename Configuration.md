@@ -1,4 +1,4 @@
-# Version 9
+# Version 9 & 10
 _This content is also available in [the readme](https://github.com/Infocaster/UrlTracker/blob/v9/main/README.md)_
 
 The URL Tracker exposes some configurations in the appsettings.json file. All configurations are optional. A complete configuration may look like this:
@@ -69,7 +69,7 @@ The URL Tracker exposes some configurations in the appsettings.json file. All co
 |:-----|:--------|:------------|
 | bool | `true`  | Set this value to `false` to completely disable redirect caching.
 
-_Continue on to learn [how to extend the URL Tracker](./Extending#version-9)._
+_Continue on to learn [how to extend the URL Tracker](./Extending#version-9--10)._
 
 ***
 
