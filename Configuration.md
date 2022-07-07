@@ -74,7 +74,7 @@ The URL Tracker exposes some configurations in the appsettings.json file. All co
 
 | Type | Default | Description |
 |:-----|:--------|:------------|
-| List<string> | empty  | Add values to this list that should be ignored in the UrlTracker. This is done to enable the developer to prevent the UrlTracker from getting clogged by "spam" from crawlers like wpadmin or other urls that can be bothersome without needing the content editor to add ignores.
+| List<string> | empty  | Add values to this list that should be ignored in the UrlTracker. This is done to enable the developer to prevent the UrlTracker from getting clogged by "spam" from crawlers like wpadmin or other urls that can be bothersome without needing the content editor to add ignores. The filter for the urls in this list use a .Contains method, this means that it is not needed to fill in entire urls. We recommend using paths e.g. "this-is-an-ignored-url".
 ***
 
 # Version 5
