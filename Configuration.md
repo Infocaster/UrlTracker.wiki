@@ -14,7 +14,8 @@ The URL Tracker exposes some configurations in the appsettings.json file. All co
         "CacheRegexRedirects": true,
         "InterceptSlidingCacheMinutes": 2880,
         "MaxCachedIntercepts": 5000,
-        "EnableInterceptCaching": true
+        "EnableInterceptCaching": true,
+        "BlockedUrlsList": []
     }
 }
 ```
@@ -69,8 +70,11 @@ The URL Tracker exposes some configurations in the appsettings.json file. All co
 |:-----|:--------|:------------|
 | bool | `true`  | Set this value to `false` to completely disable redirect caching.
 
-_Continue on to learn [how to extend the URL Tracker](./Extending#version-9--10)._
+## BlockedUrlsList
 
+| Type | Default | Description |
+|:-----|:--------|:------------|
+| List<string> | empty  | Add values to this list that should be ignored in the UrlTracker. This is done to enable the developer to prevent the UrlTracker from getting clogged by "spam" from crawlers like wpadmin or other urls that can be bothersome without needing the content editor to add ignores.
 ***
 
 # Version 5
