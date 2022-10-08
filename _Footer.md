@@ -1,2 +1,3 @@
+This documentation is up-to-date with version 10.2.0-beta.1 and higher. For older versions, please check [the documentation history](https://github.com/Infocaster/UrlTracker.Docs).
 If something is missing or some information is incorrect, please create an issue in [our issue tracker](https://github.com/Infocaster/UrlTracker/issues) to let us know!
 If you have any questions, feel free to check out [our discussions](https://github.com/Infocaster/UrlTracker/discussions).
