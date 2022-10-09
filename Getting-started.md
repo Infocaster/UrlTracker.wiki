@@ -1,4 +1,3 @@
-# Getting Started
 _This content is also available in [the readme](https://github.com/Infocaster/UrlTracker/blob/v9/main/README.md)_
 
 ## Requirements

@@ -1,4 +1,3 @@
-# Frequently asked questions
 ## Why does my redirect not work?
 There are many reasons why a redirect might not work. To get more insight in what the URL Tracker is doing, follow these steps:
  1. Set loglevel to Debug or lower
